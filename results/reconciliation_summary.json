@@ -1,0 +1,24 @@
+{
+  "ticker": "AAPL",
+  "window": [
+    "2015-02-17",
+    "2017-02-17"
+  ],
+  "dates_in_vendor_a_only": 1,
+  "dates_in_vendor_b_only": 0,
+  "dates_in_both": 506,
+  "flagged_beyond_tolerance": 507,
+  "tolerance_pct": 1.0,
+  "mean_pct_diff_on_matched_dates": 300.000149,
+  "max_pct_diff_on_matched_dates": 300.008549,
+  "root_cause_diagnosis": {
+    "root_cause": "systematic_price_ratio",
+    "ratio_mean": 4.000001,
+    "ratio_std": 4.916e-05,
+    "matches_known_aapl_2020_4for1_split_adjustment": true,
+    "explanation": "Vendor A retroactively applies the 2020-08-31 4-for-1 AAPL split to historical prices; Vendor B is a static pre-2020 snapshot and does not. Every flagged row is explained by this single, known, benign cause -- not independent data-quality defects.",
+    "post_adjustment_max_pct_diff": 0.00216,
+    "post_adjustment_mean_pct_diff": 0.000839,
+    "rows_still_flagged_after_adjustment": 0
+  }
+}

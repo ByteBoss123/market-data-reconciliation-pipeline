@@ -1,0 +1,23 @@
+{
+  "total_rows": 19159,
+  "rows_with_any_failure": 0,
+  "pass_rate_pct": 100.0,
+  "checks": {
+    "null_required_fields": {
+      "failed_rows": 0,
+      "sample": []
+    },
+    "ohlc_inconsistent": {
+      "failed_rows": 0,
+      "sample": []
+    },
+    "negative_volume": {
+      "failed_rows": 0,
+      "sample": []
+    },
+    "duplicate_ticker_date_source": {
+      "failed_rows": 0,
+      "sample": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "total_anomalies_flagged": 131,
+  "anomalies_by_ticker": {
+    "AAPL": 72,
+    "GOOG": 12,
+    "MSFT": 11,
+    "TSLA": 10,
+    "NFLX": 10,
+    "META": 8,
+    "NVDA": 8
+  }
+}

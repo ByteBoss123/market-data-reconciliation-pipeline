@@ -1,0 +1,125 @@
+[
+  {
+    "vendor": "hypothetical_bloomberg_style_feed",
+    "columns": [
+      {
+        "vendor_column": "DATE",
+        "proposed_canonical_field": "date",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "PX_OPEN",
+        "proposed_canonical_field": "open",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "PX_HIGH",
+        "proposed_canonical_field": "high",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "PX_LOW",
+        "proposed_canonical_field": "low",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "PX_LAST",
+        "proposed_canonical_field": "close",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "PX_VOLUME",
+        "proposed_canonical_field": "volume",
+        "match_score": 100.0,
+        "auto_accepted": true
+      }
+    ]
+  },
+  {
+    "vendor": "hypothetical_generic_csv_export",
+    "columns": [
+      {
+        "vendor_column": "trade_date",
+        "proposed_canonical_field": "date",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "opening_price",
+        "proposed_canonical_field": "open",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "day_high",
+        "proposed_canonical_field": "high",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "day_low",
+        "proposed_canonical_field": "low",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "settle",
+        "proposed_canonical_field": "close",
+        "match_score": 100.0,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "shares_traded",
+        "proposed_canonical_field": "volume",
+        "match_score": 100.0,
+        "auto_accepted": true
+      }
+    ]
+  },
+  {
+    "vendor": "hypothetical_messy_vendor_export",
+    "columns": [
+      {
+        "vendor_column": "TxnDate",
+        "proposed_canonical_field": "date",
+        "match_score": 72.7,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "OpeningPx",
+        "proposed_canonical_field": "open",
+        "match_score": 72.7,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "HighestPx",
+        "proposed_canonical_field": "high",
+        "match_score": 61.5,
+        "auto_accepted": false
+      },
+      {
+        "vendor_column": "LowestPx",
+        "proposed_canonical_field": "low",
+        "match_score": 54.5,
+        "auto_accepted": false
+      },
+      {
+        "vendor_column": "ClosingPx",
+        "proposed_canonical_field": "close",
+        "match_score": 72.7,
+        "auto_accepted": true
+      },
+      {
+        "vendor_column": "VolTraded",
+        "proposed_canonical_field": "date",
+        "match_score": 63.2,
+        "auto_accepted": false
+      }
+    ]
+  }
+]
