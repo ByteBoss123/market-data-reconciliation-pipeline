@@ -2,9 +2,8 @@
 Vendor onboarding: map an unfamiliar vendor's column names onto the
 canonical internal schema.
 
-This is the deterministic baseline for the "review vendor specs and
-sample files, map fields to internal models" step in the JD. Given a
-new vendor's sample file header, it:
+This is a deterministic baseline for mapping a vendor's fields to the
+internal model. Given a new vendor's sample file header, it:
 
   1. Uses an explicit synonym dict when one is supplied (the fast path
      once a vendor's schema has been reviewed and documented — this is
