@@ -2,9 +2,8 @@
 Cross-vendor reconciliation: for the ticker/date window covered by BOTH
 real vendor feeds (AAPL, 2015-02-17 to 2017-02-17), join on (ticker, date)
 and compare close prices. Rows whose close prices diverge by more than
-RECONCILE_TOLERANCE_PCT are flagged for investigation, exactly as the JD
-describes ("implementing and running validation checks, anomaly detection,
-and reconciliation logic ... investigate root causes").
+RECONCILE_TOLERANCE_PCT are flagged for investigation, and
+the likely root cause is diagnosed.
 """
 from __future__ import annotations
 
